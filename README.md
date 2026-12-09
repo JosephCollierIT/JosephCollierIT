@@ -1,20 +1,23 @@
-<h1>Hi, I'm Joseph, an <a href="https://linkedin.com/in/josephcollierit">IT Professional</a>☺</h1>
+# Hi, I'm Joseph 👋
 
-<h2> Information Technology Projects:</h2>
+## About
+I'm a software engineering student at Western Governors University (WGU), working toward my B.S. in Software Engineering. I got my start in tech through the CourseCareers IT Professional program, where I built a help desk lab: osTicket on Azure virtual machines with IIS, Active Directory administration and file permissions, and Windows 10 support. Before tech, I spent nearly six years in leadership, working up to Operations Manager and leading teams of 50 to 65+. I live in Las Vegas, NV, and I'm open to relocating.
 
-- <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Prerequisites and Installation](https://github.com/JosephCollierIT/osticket-prereqs)
+## Currently learning
+- Software engineering at WGU (Dec 2026 to Dec 2028)
 
-- <b>Microsoft Azure</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/JosephCollierIT/configure-ad)
-  - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/JosephCollierIT/azure-network-protocols)
+## Projects
+**Help desk lab (CourseCareers IT Professional program)**
+- [osTicket: Prerequisites and Installation](https://github.com/JosephCollierIT/osticket-prereqs): I set up the osTicket help desk ticketing system on a Windows 10 Azure VM with IIS, PHP, and MySQL.
+- [osTicket: Post-Install Configuration](https://github.com/JosephCollierIT/post-install-config)
+- [osTicket: Ticket Lifecycle](https://github.com/JosephCollierIT/Ticket-Lifecycle): a ticket from intake to resolution.
+- [Active Directory on Azure VMs](https://github.com/JosephCollierIT/configure-ad): on-premises Active Directory deployed in Azure.
+- [Azure Network Security Groups and Protocols](https://github.com/JosephCollierIT/azure-network-protocols): inspecting network traffic between Azure VMs with Wireshark.
 
-<h2>Connect with me:</h2>
+## Skills
+Windows 10 support · Active Directory · File permissions · Microsoft Azure (Virtual Machines) · IIS · osTicket · Remote Desktop · Troubleshooting · Team leadership
 
+## Contact
+- LinkedIn: [linkedin.com/in/josephcollier0](https://www.linkedin.com/in/josephcollier0)
 
-[<img align="left" alt="Joseph | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-
-
-[linkedin]: https://linkedin.com/in/josephcollierit
-
+I'm looking for entry-level software, IT support, and technical roles.
